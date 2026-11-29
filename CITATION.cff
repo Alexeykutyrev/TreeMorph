@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software or the trunk morphology indices, please cite the article below."
+title: "TreeMorph: keypoint-based assessment of apple tree trunk morphology (code fragments)"
+authors:
+  - family-names: Kutyrev
+    given-names: Alexey
+    email: alexeykutyrev@gmail.com
+    affiliation: "Federal Scientific Agroengineering Center VIM"
+  - family-names: Khort
+    given-names: Dmitry
+  - family-names: Smirnov
+    given-names: Igor
+  - family-names: Pupin
+    given-names: Daniil
+  - family-names: Zubina
+    given-names: Valeria
+  - family-names: Potapenkov
+    given-names: Nikita
+license: MIT
+preferred-citation:
+  type: article
+  title: "Keypoint-Based Assessment of Apple Tree Trunk Morphology for Robotic Orchard Monitoring"
+  authors:
+    - family-names: Kutyrev
+      given-names: Alexey
+    - family-names: Khort
+      given-names: Dmitry
+    - family-names: Smirnov
+      given-names: Igor
+    - family-names: Pupin
+      given-names: Daniil
+    - family-names: Zubina
+      given-names: Valeria
+    - family-names: Potapenkov
+      given-names: Nikita
+  journal: "Agriculture"
+  publisher:
+    name: "MDPI"
+  year: 2026
+  notes: "Submitted; volume, pages and DOI will be added after publication."
